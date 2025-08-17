@@ -99,14 +99,6 @@ All API calls use `POST` with `application/x-www-form-urlencoded`.
 
 ---
 
-## 👤 About the Creator
-
-**Teguh Rijanandi**
-📧 [teguhrijanandi02@gmail.com](mailto:teguhrijanandi02@gmail.com)
-
-This application is an independent project developed out of personal interest in server management and mobile app development.
-
----
 
 ## 📄 License
 
